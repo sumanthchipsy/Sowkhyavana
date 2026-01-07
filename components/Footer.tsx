@@ -19,7 +19,7 @@ const Footer: React.FC = () => {
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-12 pt-10 md:pt-0">
-          
+
           {/* Contact Info */}
           <div className="lg:pl-10 space-y-4 pt-14">
             <div className="flex items-start space-x-3">
@@ -43,7 +43,7 @@ const Footer: React.FC = () => {
               <i className="far fa-envelope text-accent"></i>
               <p className="text-sm text-gray-300">pareeka@shridharmasthala.org</p>
             </div>
-            
+
             <div className="flex space-x-4 mt-10">
               {SOCIAL_LINKS.map((link, idx) => (
                 <a key={idx} className="text-accent hover:text-white transition" href={link.href}>
@@ -88,7 +88,7 @@ const Footer: React.FC = () => {
 
       <div className="bg-[#0f2e1b] dark:bg-black border-t border-white/10 py-4 text-center">
         <p className="text-sm text-accent/80 capitalize tracking-wider">
-          Developed By Sumanth
+          Developed By UB Sumanth
         </p>
       </div>
     </footer>
