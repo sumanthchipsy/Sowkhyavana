@@ -88,7 +88,7 @@ const Footer: React.FC = () => {
 
       <div className="bg-[#0f2e1b] dark:bg-black border-t border-white/10 py-4 text-center">
         <p className="text-sm text-accent/80 capitalize tracking-wider">
-          Developed By
+          Developed By Sumanth
         </p>
       </div>
     </footer>
